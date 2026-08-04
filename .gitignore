@@ -2,7 +2,28 @@
 __pycache__/
 *.py[codz]
 *$py.class
+# Virtual environment
+.venv/
 venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 # C extensions
 *.so
 
